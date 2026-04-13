@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M0,0 L80,0 L80,80 L0,80 Z" />
+
+    <!-- Laptop screen -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M12,18 Q12,14 16,14 L64,14 Q68,14 68,18 L68,52 Q68,56 64,56 L16,56 Q12,56 12,52 Z" />
+
+    <!-- Laptop screen inner (code/content area) -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M16,18 L64,18 L64,52 L16,52 Z" />
+
+    <!-- Code lines on screen -->
+    <path
+        android:fillColor="#69F0AE"
+        android:pathData="M20,24 L44,24 L44,26 L20,26 Z" />
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M20,30 L36,30 L36,32 L20,32 Z" />
+    <path
+        android:fillColor="#69F0AE"
+        android:pathData="M22,36 L50,36 L50,38 L22,38 Z" />
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M22,42 L40,42 L40,44 L22,44 Z" />
+    <path
+        android:fillColor="#69F0AE"
+        android:pathData="M22,48 L34,48 L34,50 L22,50 Z" />
+
+    <!-- Laptop base -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M8,56 L72,56 L68,64 L12,64 Z" />
+
+    <!-- Laptop hinge -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M34,56 L46,56 L46,58 L34,58 Z" />
+
+    <!-- Wrench tool icon (small, bottom right) -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M58,58 Q64,56 65,62 Q63,64 60,62 L56,68 L54,66 L58,60 Z" />
+
+</vector>

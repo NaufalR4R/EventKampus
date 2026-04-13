@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#FFEBEE"
+        android:pathData="M0,0 L80,0 L80,80 L0,80 Z" />
+
+    <!-- Trophy cup body -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M24,15 L56,15 L52,42 Q50,50 40,50 Q30,50 28,42 Z" />
+
+    <!-- Trophy cup handles -->
+    <path
+        android:fillColor="#F57F17"
+        android:strokeColor="#F57F17"
+        android:strokeWidth="3"
+        android:pathData="M24,20 Q14,20 14,30 Q14,38 24,38"
+        android:fillAlpha="0" />
+    <path
+        android:fillColor="#F57F17"
+        android:strokeColor="#F57F17"
+        android:strokeWidth="3"
+        android:pathData="M56,20 Q66,20 66,30 Q66,38 56,38"
+        android:fillAlpha="0" />
+
+    <!-- Trophy stem -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M36,50 L44,50 L44,60 L36,60 Z" />
+
+    <!-- Trophy base -->
+    <path
+        android:fillColor="#F57F17"
+        android:pathData="M26,60 L54,60 L54,67 L26,67 Z" />
+
+    <!-- Star on trophy -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,22 L42,28 L48,28 L43,32 L45,38 L40,34 L35,38 L37,32 L32,28 L38,28 Z" />
+
+</vector>

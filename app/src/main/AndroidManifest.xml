@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.eventKampus">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_event_campus_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_event_campus_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EventKampus">
+
+        <!-- SplashActivity sebagai LAUNCHER (entry point aplikasi) -->
+        <activity
+            android:name=".ui.SplashActivity"
+            android:theme="@style/Theme.EventKampus.Splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.EventListActivity"
+            android:exported="false"
+            android:label="Daftar Event" />
+
+        <activity
+            android:name=".ui.EventDetailActivity"
+            android:exported="false"
+            android:label="Detail Event"
+            android:parentActivityName=".ui.EventListActivity" />
+
+    </application>
+
+</manifest>

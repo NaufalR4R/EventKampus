@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Event Kampus</string>
+    <string name="btn_lihat_event">Lihat Event</string>
+    <string name="btn_keluar">Keluar</string>
+    <string name="btn_daftar_event">Daftar Event</string>
+    <string name="label_tanggal">Tanggal</string>
+    <string name="label_lokasi">Lokasi</string>
+    <string name="label_penyelenggara">Penyelenggara</string>
+    <string name="label_deskripsi">Deskripsi</string>
+    <string name="msg_daftar_sukses">Anda telah mendaftar ke event ini!</string>
+    <string name="msg_event_tidak_ditemukan">Event tidak ditemukan.</string>
+</resources>

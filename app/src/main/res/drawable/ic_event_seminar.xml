@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#EDE7F6"
+        android:pathData="M0,0 L80,0 L80,80 L0,80 Z" />
+
+    <!-- Podium / stage -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M20,55 L60,55 L60,65 L20,65 Z" />
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M28,42 L52,42 L52,55 L28,55 Z" />
+
+    <!-- Microphone stand -->
+    <path
+        android:fillColor="#6A1B9A"
+        android:strokeColor="#6A1B9A"
+        android:strokeWidth="2"
+        android:pathData="M40,22 L40,42" />
+
+    <!-- Microphone head -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M35,16 Q35,10 40,10 Q45,10 45,16 L45,25 Q45,28 40,28 Q35,28 35,25 Z" />
+
+    <!-- Audience dots -->
+    <path android:fillColor="#CE93D8" android:pathData="M14,72 A4,4 0 1,1 13.99,72 Z" />
+    <path android:fillColor="#CE93D8" android:pathData="M28,72 A4,4 0 1,1 27.99,72 Z" />
+    <path android:fillColor="#CE93D8" android:pathData="M40,72 A4,4 0 1,1 39.99,72 Z" />
+    <path android:fillColor="#CE93D8" android:pathData="M52,72 A4,4 0 1,1 51.99,72 Z" />
+    <path android:fillColor="#CE93D8" android:pathData="M66,72 A4,4 0 1,1 65.99,72 Z" />
+
+</vector>
